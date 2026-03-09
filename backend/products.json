@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "price": 299.99,
+    "originalPrice": 399.99,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop",
+    "rating": 4.8,
+    "reviews": 2341,
+    "description": "Premium wireless headphones with industry-leading noise cancellation technology."
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch ",
+    "category": "Electronics",
+    "price": 449.99,
+    "originalPrice": 549.99,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop",
+    "rating": 4.7,
+    "reviews": 1876,
+    "description": "Advanced smartwatch with health monitoring and seamless connectivity."
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "category": "Footwear",
+    "price": 129.99,
+    "originalPrice": 179.99,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop",
+    "rating": 4.6,
+    "reviews": 3102,
+    "description": "Lightweight performance running shoes with advanced cushioning technology."
+  },
+  {
+    "id": 4,
+    "name": "Leather Wallet",
+    "category": "Accessories",
+    "price": 49.99,
+    "originalPrice": 69.99,
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400&h=400&fit=crop",
+    "rating": 4.5,
+    "reviews": 987,
+    "description": "Slim genuine leather wallet with RFID protection and multiple card slots."
+  },
+  {
+    "id": 5,
+    "name": "4K Ultra HD Camera",
+    "category": "Electronics",
+    "price": 799.99,
+    "originalPrice": 999.99,
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400&h=400&fit=crop",
+    "rating": 4.9,
+    "reviews": 654,
+    "description": "Professional mirrorless camera with 4K video and advanced autofocus system."
+  },
+  {
+    "id": 6,
+    "name": "Yoga Mat Premium",
+    "category": "Sports",
+    "price": 79.99,
+    "originalPrice": 99.99,
+    "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=400&h=400&fit=crop",
+    "rating": 4.4,
+    "reviews": 1543,
+    "description": "Eco-friendly non-slip yoga mat with alignment lines and carrying strap."
+  },
+  {
+    "id": 7,
+    "name": "Casual Jacket",
+    "category": "Clothing",
+    "price": 89.99,
+    "originalPrice": 129.99,
+    "image": "https://images.unsplash.com/photo-1624548140129-74786c5f1279?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "rating": 4.3,
+    "reviews": 765,
+    "description": "Classic denim jacket with a modern slim fit and premium fabric quality."
+  },
+  {
+    "id": 8,
+    "name": "Coffee Mug ",
+    "category": "Home & Kitchen",
+    "price": 34.99,
+    "originalPrice": 49.99,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400&h=400&fit=crop",
+    "rating": 4.6,
+    "reviews": 2109,
+    "description": "Set of 4 handcrafted ceramic coffee mugs with ergonomic handles."
+  },
+  {
+    "id": 9,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 149.99,
+    "originalPrice": 199.99,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=400&fit=crop",
+    "rating": 4.7,
+    "reviews": 1432,
+    "description": "360-degree surround sound speaker with 24-hour battery life and waterproof design."
+  },
+  {
+    "id": 10,
+    "name": "Stainless Steel Water Bottle",
+    "category": "Sports",
+    "price": 39.99,
+    "originalPrice": 54.99,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&h=400&fit=crop",
+    "rating": 4.5,
+    "reviews": 3456,
+    "description": "Double-wall insulated bottle keeping drinks cold 24hrs and hot 12hrs."
+  },
+  {
+    "id": 11,
+    "name": "Sunglasses ",
+    "category": "Accessories",
+    "price": 69.99,
+    "originalPrice": 99.99,
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=400&h=400&fit=crop",
+    "rating": 4.4,
+    "reviews": 876,
+    "description": "Polarized UV-400 protection aviator sunglasses with gold metal frame."
+  },
+  {
+    "id": 12,
+    "name": "Indoor Plant ",
+    "category": "Home & Garden",
+    "price": 59.99,
+    "originalPrice": 79.99,
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400&h=400&fit=crop",
+    "rating": 4.8,
+    "reviews": 543,
+    "description": "Curated set of 3 low-maintenance indoor plants with decorative ceramic pots."
+  }
+]
